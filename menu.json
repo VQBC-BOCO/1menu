@@ -123,16 +123,6 @@
       ]
     },
     {
-      "name": "Exasberryated Worm Farm",
-      "abv": "7.5% ABV",
-      "desc": "Pastry sour with blueberry, blackberry, black currant, vanilla and lactose.",
-      "prices": [
-        "4oz: $5",
-        "12oz: $9",
-        "16oz: $10"
-      ]
-    },
-    {
       "name": "The Foggy Valley Belgian Dark Strong Ale",
       "abv": "8.4% ABV",
       "desc": "Delicate yet full of flavor w/ notes of dark fruit, cake, and molasses",
@@ -140,6 +130,16 @@
         "4oz: $4",
         "12oz: $7",
         "16oz: $9"
+      ]
+    },
+    {
+      "name": "Exasberryated Worm Farm",
+      "abv": "7.5% ABV",
+      "desc": "Pastry sour with blueberry, blackberry, black currant, vanilla and lactose.",
+      "prices": [
+        "4oz: $5",
+        "12oz: $9",
+        "16oz: $10"
       ]
     }
   ]
