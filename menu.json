@@ -32,16 +32,6 @@
       ]
     },
     {
-      "name": "The Foggy Valley Belgian Dark Strong ale",
-      "abv": "8.4% ABV",
-      "desc": "Delicate yet full of flavor w/ notes of dark fruit, cake, and molasses",
-      "prices": [
-        "4oz: $4",
-        "12oz: $7",
-        "16oz: $9"
-      ]
-    },
-    {
       "name": "Boombox Pale Ale",
       "abv": "6.0% ABV",
       "desc": "West Coast Pale with Idaho 7, Cascade w/ Citra dry hop.",
@@ -68,6 +58,16 @@
       "prices": [
         "4oz: $5",
         "12oz: $9",
+        "16oz: $10"
+      ]
+    },
+    {
+      "name": "Hang In There Hazy IPA",
+      "abv": "7.9% ABV",
+      "desc": "A lush hazy utilizing Citra & Azzacca hops",
+      "prices": [
+        "4oz: $4",
+        "12oz: $8",
         "16oz: $10"
       ]
     }
@@ -133,11 +133,13 @@
       ]
     },
     {
-      "name": "Hop Tea",
-      "abv": "0.0% ABV",
-      "desc": "Citra Hops, Green Tea and Carbonated Water.",
+      "name": "The Foggy Valley Belgian Dark Strong Ale",
+      "abv": "8.4% ABV",
+      "desc": "Delicate yet full of flavor w/ notes of dark fruit, cake, and molasses",
       "prices": [
-        "On Tap Now"
+        "4oz: $4",
+        "12oz: $7",
+        "16oz: $9"
       ]
     }
   ]
