@@ -22,6 +22,16 @@
       ]
     },
     {
+      "name": "Headier Than Thou Hazy IPA",
+      "abv": "6.0% ABV",
+      "desc": "Hazy IPA w/ Mosaic and Strata hops.",
+      "prices": [
+        "4oz: $4",
+        "12oz: $8",
+        "16oz: $9"
+      ]
+    },
+    {
       "name": "Not My Lover Belgian Pale",
       "abv": "5.2% ABV",
       "desc": "Soft malt character and floral hop notes. Belgian yeast and local malt.",
@@ -37,16 +47,6 @@
       "desc": "West Coast Pale with Idaho 7, Cascade w/ Citra dry hop.",
       "prices": [
         "4oz: $5",
-        "12oz: $8",
-        "16oz: $9"
-      ]
-    },
-    {
-      "name": "Headier Than Thou Hazy IPA",
-      "abv": "6.0% ABV",
-      "desc": "Hazy IPA w/ Mosaic and Strata hops.",
-      "prices": [
-        "4oz: $4",
         "12oz: $8",
         "16oz: $9"
       ]
@@ -140,6 +140,16 @@
         "4oz: $5",
         "12oz: $9",
         "16oz: $10"
+      ]
+    },
+    {
+      "name": "Vision Quench Hard Seltzer",
+      "abv": "5.5% ABV",
+      "desc": "",
+      "prices": [
+        "4oz: $4",
+        "12oz: $7",
+        "16oz: $8"
       ]
     }
   ]
