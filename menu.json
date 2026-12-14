@@ -2,6 +2,16 @@
   "subtitle": "Weekly Turntable Tues @7 | Open Mic Weds @6 | Monthly Noise Last Monday @8 | Remember beer to-go | More Art @madkingart.com",
   "left": [
     {
+      "name": "Dad Joke American Lager",
+      "abv": "5.5% ABV",
+      "desc": "Crisp and classic lager w/ Pilsner malt, corn, and rice.",
+      "prices": [
+        "4oz: $4",
+        "12oz: $7",
+        "16oz: $8"
+      ]
+    },
+    {
       "name": "Father Figure Vienna Lager",
       "abv": "4.6% ABV",
       "desc": "Light, amber hued lager w/ a malty, bread crust backbone and balanced hop profile.",
